@@ -1,0 +1,12 @@
+# Datensatz nicht auf GitHub hochladen (Datenschutz)
+*.dta
+
+# Stata temporäre Dateien
+*.stswp
+*.stsem
+*.log
+*.smcl
+
+# Windows
+Thumbs.db
+desktop.ini
